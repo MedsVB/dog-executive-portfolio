@@ -32,8 +32,7 @@ export const dogProfile = {
   instagram: 'https://instagram.com/your-dog',
 
   // --- Source Repository ---
-  // Update YOUR_USERNAME after creating the repo on GitHub
-  sourceRepo: 'https://github.com/YOUR_USERNAME/dog-executive-portfolio',
+  sourceRepo: 'https://github.com/MedsVB/dog-executive-portfolio',
 
   // --- Executive Summary ---
   executiveSummary: `Albie is a results-oriented morale executive with a proven track record in team engagement, emotional support, and high-impact cuteness deployment. Known for building inclusive, high-energy environments, he specializes in snack acquisition, nap optimization, and rapid response enthusiasm.

@@ -5,7 +5,7 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/dog-executive-portfolio.git"
+    "url": "https://github.com/MedsVB/dog-executive-portfolio.git"
   },
   "scripts": {
     "dev": "vite",

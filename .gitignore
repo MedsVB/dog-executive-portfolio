@@ -1,4 +1,42 @@
-node_modules
-dist
-.DS_Store
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local overrides
 *.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite / tooling cache
+.vite/
+.cache/
+*.tsbuildinfo
+
+# Test coverage
+coverage/
+
+# Optional npm cache directory
+.npm/
