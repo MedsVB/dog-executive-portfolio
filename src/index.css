@@ -1,0 +1,74 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Navy & white palette with gold highlights */
+  --color-canvas: #ffffff;
+  --color-surface: #f5f7fa;
+  --color-ink: #0f1b2d;
+  --color-ink-muted: #3d4f66;
+  --color-ink-subtle: #6b7c93;
+  --color-accent: #0f1b2d;
+  --color-accent-light: #1e3a5f;
+  --color-gold: #c9a84c;
+  --color-gold-light: #dfc06e;
+  --color-border: #e4e8ef;
+  --color-border-strong: #cdd4df;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+  }
+
+  ::selection {
+    @apply bg-gold/20 text-ink;
+  }
+}
+
+@layer utilities {
+  .section-padding {
+    @apply px-5 py-20 sm:px-8 lg:px-12 lg:py-28;
+  }
+
+  .container-narrow {
+    @apply mx-auto max-w-5xl;
+  }
+
+  .container-wide {
+    @apply mx-auto max-w-6xl;
+  }
+
+  .fade-in-up {
+    animation: fadeInUp 0.7s ease-out both;
+  }
+
+  .fade-in-up-delay-1 {
+    animation: fadeInUp 0.7s ease-out 0.1s both;
+  }
+
+  .fade-in-up-delay-2 {
+    animation: fadeInUp 0.7s ease-out 0.2s both;
+  }
+
+  .fade-in-up-delay-3 {
+    animation: fadeInUp 0.7s ease-out 0.3s both;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
